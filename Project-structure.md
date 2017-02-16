@@ -1,5 +1,3 @@
-# Project structure
-
 - `benchmark`: contains source code for benchmarks of separate components. We use [google benchmark](https://github.com/google/benchmark).
 - `circle.yml`: config file for [circleci](https://circleci.com) -- our continuos integration service
 - `CMakeLists.txt`: main cmake file, which contains build options, target for libametsuchi
