@@ -1,5 +1,3 @@
-# Developers guide
-
 ## Build project
 
 ```bash
