@@ -1,0 +1,1 @@
+# Ametsuchi Wiki Home
