@@ -83,4 +83,11 @@ If you want to create module with name `HelloWorld` (for example), then do the f
   benchmark/ametsuchi/hello_world/<sources>.cc  // write benchmark, if applicable
   ```
 
+Don't forget to add benchmark and test to according `CMakeLists.txt`:
 
+```cmake
+# benchmark/CMakeLists.txt
+AddBenchmark(hello_world_benchmark benchmark/ametsuchi/hello_world.cc)
+# test/CMakeLists.txt
+AddTest(hello_world_test test/ametsuchi/hello_world.cc)
+```
