@@ -1,5 +1,5 @@
 # Ametsuchi Wiki Home
 
-## Release plan
-
+* [Developers guide](Developers-guide)
+* [Project structure](Project-structure)
 * [Milestone plan](Milestone-plan)
