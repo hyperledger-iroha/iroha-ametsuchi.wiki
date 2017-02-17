@@ -41,6 +41,7 @@ We strictly recommend to use it.
 To save your time, we prepared [.clang-format](https://rogeriodossantos.github.io/MainPage/Clang_-_Automate_Cpp_Google_Style_format_using_Clang-Format/) for tool [clang-format](http://clang.llvm.org/docs/ClangFormat.html) 
 and [CPPLINT.cfg](https://github.com/google/styleguide/tree/gh-pages/cpplint) for tool [cpplint](https://github.com/google/styleguide/tree/gh-pages/cpplint), 
 which can be easily integrated into your favourite IDE. 
+For consistent line endings, source file encodings and similar issues, we use [editorconfig](http://editorconfig.org/).
 
 These tools help us to not make stupid mistakes and keep our code clean and readable.
 
