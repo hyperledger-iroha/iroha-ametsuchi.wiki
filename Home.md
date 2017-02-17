@@ -2,4 +2,4 @@
 
 ## Release plan
 
-* [Milestone plan](../Milestone-plan)
+* [Milestone plan](Milestone-plan)
