@@ -3,20 +3,13 @@
 ```bash
 $ git clone https://github.com/hyperledger/iroha-ametsuchi
 $ cd iroha-ametsuchi
-$ mkdir build
-$ cd build
+$ mkdir build && cd build && cmake .. && make
 
-# -DCMAKE_BUILD_TYPE=Debug     (Debug/Release, default Debug)
-# -DTESTING=On                 (build tests: On/Off, default Off)
-# -DBENCHMARKING=On            (build benchmarks: On/Off, default Off)
-# -DDOCS=On                    (build doxygen docs: On/Off, default Off)
-$ cmake .. \
-  -DCMAKE_BUILD_TYPE=Debug \
-  -DTESTING=On \
-  -DBENCHMARKING=On \
-  -DDOCS=On
-
-$ make -j4 
+You can change build configs via flags:
+ -DCMAKE_BUILD_TYPE=Debug     (Debug/Release, default Debug)
+ -DTESTING=On                 (build tests: On/Off, default On)
+ -DBENCHMARKING=OFF           (build benchmarks: On/Off, default Off)
+ -DDOCS=OFF                   (build doxygen docs: On/Off, default Off)
 
 $ tree -L 1 .
 ├── benchmark                  # benchmark executables 
