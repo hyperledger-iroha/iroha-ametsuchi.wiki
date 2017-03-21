@@ -1,5 +1,3 @@
-## Design
-
 Ametsuchi consists of two separate components, which are unified in a single interface. 
 
 ### 1. TX store
@@ -15,7 +13,7 @@ It is a storage for all transactions. Basically it consists of two main files:
 
 > TODO
 
-### Ametsuchi interface
+# Ametsuchi interface
 
 - `append([TX])` -- user is able to append one or multiple transactions. Each transaction will be applied to WSV and TX store.
   - ametsuchi makes a checkpoint (last consistent state).
