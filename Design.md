@@ -7,7 +7,7 @@ It is a storage for all transactions. Basically it consists of two main files:
 - **File 1** - append-only file, which stores records in format `| length | bytes[length] |`. Consider it as a on-disk linked-list.
 - **File 2** - append-only file, which contains offsets to records in **File 1**. All records inside have the same length (8 bytes). It makes iteration over **File 1** easy and efficient, providing random access iterator.
 
-
+> TODO
 
 # 2. World State View (WSV)
 
