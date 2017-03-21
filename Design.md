@@ -15,7 +15,7 @@ It is a storage for all transactions. Basically it consists of two main files:
 
 # Ametsuchi interface
 
-- `append([TX])` -- user is able to append one or multiple transactions. Each transaction will be applied to WSV and TX store.
+- `append([TX])` -- user is able to append one or multiple transactions. Each transaction will be applied to WSV and TX store. This is a blocking call.
   - ametsuchi makes a checkpoint (last consistent state).
   - atomically applies new transactions one-by-one to both components (tx store and wsv),  and calculates new merkle root of block and global merkle root.
   - returns new global merkle root to the user
