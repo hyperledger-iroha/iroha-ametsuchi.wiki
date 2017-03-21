@@ -1,6 +1,6 @@
 Ametsuchi consists of two separate components, which are unified in a single interface. 
 
-### 1. TX store
+# 1. TX store
 
 It is a storage for all transactions. Basically it consists of two main files:
 
@@ -9,9 +9,11 @@ It is a storage for all transactions. Basically it consists of two main files:
 
 
 
-### 2. World State View (WSV)
+# 2. World State View (WSV)
 
-> TODO
+World State View is a reflection of current state of a ledger. If you apply all transactions saved in TX store in order, you will get WSV. 
+
+>TODO
 
 # Ametsuchi interface
 
@@ -21,3 +23,5 @@ It is a storage for all transactions. Basically it consists of two main files:
   - returns new global merkle root to the user
 - `commit()` -- after consensus, iroha makes this call to apply and save transactions to ledger.
 - `revert()` -- in case of any troubles last transactions can be discarded by this command. New state of TX Store and WSV will be the same as at last checkpoint.
+
+> TODO
