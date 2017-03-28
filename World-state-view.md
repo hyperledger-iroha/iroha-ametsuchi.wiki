@@ -1,6 +1,6 @@
-#World State View (WSV)
+# World State View (WSV)
 
-##Queries supported:
+## Queries supported:
 
 ### Queries for balances
 
